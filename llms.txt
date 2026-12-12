@@ -1,0 +1,19 @@
+# stable-checkout-ab-java
+
+> A Java checkout service that combines Infrai flag configuration and user lookup with deterministic A/B assignment.
+
+## What this repository proves
+
+User outcome: A deterministic checkout assignment function with fulfillment and receipt outcomes that can be tested without a network.
+Use case: ecommerce-ab-bucketing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.flags.get_value`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/checkout/CheckoutExperimentTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
